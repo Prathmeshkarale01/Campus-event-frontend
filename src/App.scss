@@ -1,0 +1,34 @@
+/* Global styles for the entire app */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Toastify custom styling (optional) */
+.Toastify__toast--success {
+  background: #222;
+  color: #ffcc00;
+}
+.Toastify__toast--error {
+  background: #f44336;
+  color: white;
+}
+.Toastify__toast--info {
+  background: #007bff;
+  color: white;
+}

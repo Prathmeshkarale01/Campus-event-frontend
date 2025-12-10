@@ -1,0 +1,83 @@
+/* 🌍 Global Styles - Campus Event Management */
+
+:root {
+  --primary-color: #ffcc00;
+  --dark-color: #111;
+  --light-bg: #f9f9f9;
+  --text-color: #222;
+  --muted-text: #777;
+
+  font-family: "Poppins", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--light-bg);
+}
+
+/* Reset and Layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: var(--light-bg);
+  scroll-behavior: smooth;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+p {
+  color: var(--muted-text);
+  font-size: 0.95rem;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: var(--dark-color);
+  }
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+/* Toast Overrides */
+.Toastify__toast--success {
+  background-color: var(--dark-color);
+  color: var(--primary-color);
+}
+
+.Toastify__toast--error {
+  background-color: #e53935;
+  color: #fff;
+}
+
+.Toastify__toast--info {
+  background-color: #1976d2;
+  color: #fff;
+}
